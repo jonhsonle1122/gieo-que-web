@@ -310,8 +310,8 @@ export default function CastTool() {
       `${date.getDate()}/${date.getMonth() + 1}/${date.getFullYear()} dương lịch = ngày ${lu.day} tháng ` +
       `${lu.month}${lu.leap ? " nhuận" : ""} năm ${yc.stem} ${yc.branch} âm lịch, giờ ${hb.branch} — ` +
       `Seri "${raw}": nửa đầu ${dt.first.join("+")} = ${dt.upSum} → quái thượng; ` +
-      `nửa sau ${dt.second.join("+")} = ${dt.lowBase} + giờ ${hb.branchNum} = ${dt.lowBase + hb.branchNum} → quái hạ; ` +
-      `tổng ${dt.total} + giờ ${hb.branchNum} = ${dt.total + hb.branchNum} → hào động ${r.hao_dong}`;
+      `nửa sau ${dt.second.join("+")} = ${dt.lowBase} → quái hạ; ` +
+      `tổng ${dt.total} → hào động ${r.hao_dong} (seri cộng từng chữ số, tách floor, không cộng giờ)`;
     const snapshot = {
       method: "mai-hoa",
       castKind: "seri-tien",
